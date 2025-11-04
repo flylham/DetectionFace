@@ -13,17 +13,6 @@ Program mampu:
 ✅ Menampilkan nama orang yang dikenali  
 ✅ Menampilkan "Unknown" jika wajah tidak dikenali  
 
----
-
-## 📂 Struktur Folder
-
-project/ │── train.py │── recognize.py │── README.md │── face_model.xml        ← otomatis setelah training │── labels.json           ← otomatis setelah training └── known_faces/ ├── rafly/ │   ├── 1.jpg │   └── 2.jpg └── alfa/ ├── 1.jpg └── 2.jpg
-
-> Setiap folder dalam `known_faces` = satu orang  
-> Minimal 2 foto per orang (lebih banyak = lebih akurat)
-
----
-
 ## ⚙️ Instalasi & Persiapan
 
 ### 1️⃣ Install Python package
@@ -31,11 +20,6 @@ project/ │── train.py │── recognize.py │── README.md │──
 pip install opencv-contrib-python numpy
 
 > Gunakan opencv-contrib-python agar modul cv2.face tersedia
-
-
-
-
----
 
 2️⃣ Siapkan Dataset Wajah
 
